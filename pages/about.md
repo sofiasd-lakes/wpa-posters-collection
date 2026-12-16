@@ -18,7 +18,7 @@ padding: 6em
 # Look in _includes/feature for options to easily add features to the page
 ---
 
-## About CollectionBuilder CSV
+## About This Project
 
 This site displays five Works Progress Administration (WPA) posters preserved and made accessible by the Library of Congress. Each item page includes an image file, descriptive metadata, and a link to its Library of Congress source record.
 
@@ -28,6 +28,6 @@ Images and source descriptions were gathered from the Library of Congress's Free
 
 There are no known restrictions on uses of these images. Consult the linked Library of Congress records for additional information about each poster.
 
-## About This Project
+## Author
 
 This site was created by Sofia S.D. for SI 676: Managing Digital Collections at the U-M School of Information.
