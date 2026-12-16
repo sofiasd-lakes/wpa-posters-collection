@@ -18,16 +18,16 @@ source-code: https://github.com/sofiasd-lakes/wpa-posters-collection
 # SITE SETTINGS
 #
 # title of site appears in banner
-title: WPA Posters: Digital Collection
+title: "WPA Posters: Digital Collection"
 # tagline, a short phrase that will appear throughout the site in the top banner
-tagline: A small digital exhibit created for SI676: Managing Digital Collections
+tagline: "A small digital exhibit created for SI676: Managing Digital Collections"
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
 description: "This site displays five free-use images of Works Progress Administration posters, sourced from the Library of Congress."
 # keywords, a short list of subjects describing the collection, separated by semicolon, to appear in rich markup
-keywords: WPA; posters; Works Progress Administration; art; public communication; Federal Art Project; libraries
+keywords: "WPA; posters; Works Progress Administration; art; public communication; Federal Art Project; libraries"
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
-author: Sofia S.D.
+author: "Sofia S.D."
 
 ##########
 # COLLECTION SETTINGS
