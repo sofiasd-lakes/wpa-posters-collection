@@ -20,7 +20,7 @@ padding: 5em
 
 ## About This Project
 
-This site displays five Works Progress Administration (WPA) posters preserved and made accessible by the Library of Congress. Implemented under the New Deal, the WPA was a federal agency that employed millions of people in public works projects and cultural initiatives in the later half of the Great Depression years. Posters in this collection originate from 1936 to 1941 and feature topics such as public libraries, science, photography, and environmental protection.
+This site displays five Works Progress Administration (WPA) posters preserved and made accessible by the Library of Congress. Implemented under the New Deal, the WPA was a federal agency that employed millions of people in public works projects and cultural initiatives in the later half of the Great Depression years. Posters in this collection originate between 1936 and 1941 and feature topics such as public libraries, science, photography, and environmental protection.
 
 ## Sources and Metadata
 
